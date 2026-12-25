@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "preview": "node build.mjs --preview"
+    "preview": "node build.mjs --preview",
+    "links": "node build.mjs --links"
   }
 }

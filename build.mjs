@@ -1,15 +1,18 @@
 // node build.mjs            -> dist/   the real site, one folder per page
+// node build.mjs --links    prints each city's service links for its Google listing
 // node build.mjs --preview  -> preview/index.html   the whole site in one file, for review
 import { mkdir, writeFile, readFile, cp, rm } from 'node:fs/promises';
 import { site } from './src/data/site.mjs';
-import { pages, notFound, clientData, esc } from './src/pages.mjs';
+import { pages, notFound, clientData, serviceLinks, esc } from './src/pages.mjs';
 
 const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 const seen = new Set();
 for (const p of pages) { if (seen.has(p.path) || seen.has(p.title)) throw Error('Duplicate page or title: ' + p.path); seen.add(p.path).add(p.title); }
 for (const p of pages) for (const [, u] of p.html.matchAll(/href="(\/[^"]*)"/g)) if (!seen.has(u.split('#')[0])) throw Error(`${p.path} links to missing ${u}`);
 
-if (process.argv.includes('--preview')) {
+if (process.argv.includes('--links')) {
+  for (const c of serviceLinks) console.log(`\n${c.city}  ${c.phone}\n` + c.links.map(([n, u]) => `  ${n.padEnd(26)}${u}`).join('\n'));
+} else if (process.argv.includes('--preview')) {
   const css = await readFile('public/style.css', 'utf8'), js = await readFile('public/app.js', 'utf8');
   let style = css;
   for (const m of new Set(css.match(/\/fonts\/[\w-]+\.woff2/g))) style = style.replaceAll(m, 'data:font/woff2;base64,' + (await readFile('public' + m)).toString('base64'));

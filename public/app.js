@@ -46,7 +46,7 @@
       chips.forEach((x) => x.setAttribute('aria-pressed', x === b));
       const d = D[b.dataset.s];
       ans.style.setProperty('--c', d.color); $('use', ans).setAttribute('href', '#b-' + d.art);
-      $('h3', ans).textContent = d.pest; $('.line', ans).textContent = d.intro;
+      $('h3', ans).textContent = d.pest; $('p', ans).textContent = d.where || b.dataset.s === 'bee-removal' ? 'Most likely' : 'Sounds like'; $('.line', ans).textContent = d.intro;
       const a = $('.go', ans); a.textContent = d.name; a.href = href(`/services/${b.dataset.s}/`);
       ans.classList.remove('in'); void ans.offsetWidth; ans.classList.add('in');
     }));
@@ -56,8 +56,8 @@
     const count = () => {
       const n = ticks.filter((t) => t.checked).length;
       $$('.meter .bug', tally).forEach((b, i) => b.classList.toggle('on', i < n));
-      $('h3', tally).textContent = n ? `${n} ${n === 1 ? 'sign' : 'signs'} of ${tally.dataset.pest}` : 'Nothing ticked yet';
-      $('p', tally).textContent = n ? 'Read these out when you call, so you get matched with the right pro.' : 'Even one sign is worth a call. Tick any that fit and read them out when you ring.';
+      $('h3', tally).textContent = n ? `${n} ${n === 1 ? tally.dataset.one : tally.dataset.many}` : 'Nothing ticked yet';
+      $('p', tally).textContent = n ? 'Read these out when you call, so you get matched with the right pro.' : 'Even one is worth a call. Tick any that fit and read them out when you ring.';
     };
     ticks.forEach((t) => t.addEventListener('change', count));
     if (tally) count();

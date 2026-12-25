@@ -1,11 +1,15 @@
-// Each entry makes /services/<slug>/ and /<city>/<slug>/ for every live city.
+// Each entry makes /services/<slug>/, plus /<city>/<slug>/ in every city that lists the slug in its own services.
+// Google listings link to the city pages, so do not change a slug once a listing uses it.
+// cost and safe are the pricing and pet-safety answers. more adds an extra section. words overrides headings.
 export const services = [
   {
-    slug: 'rodent-control', name: 'Rodent control', pest: 'Mice and rats', art: 'mouse', where: 'Attic', color: '#f3b9a2',
+    slug: 'rodent-control', name: 'Rodent control', pest: 'Mice and rats', art: 'mouse', still: true, where: 'Attic', color: '#f3b9a2',
     line: 'Scratching overhead once the house goes quiet.',
     intro: 'Mice and rats come in for warmth, food and somewhere to nest. A mouse can squeeze through a gap about as wide as a pencil, so finding the way in matters as much as clearing out the ones already inside.',
     signs: ['Scratching in the ceiling or walls at night', 'Small dark droppings along walls or in drawers', 'Chewed food packets, wires or wood', 'Greasy rub marks along baseboards', 'Shredded paper or insulation'],
     visit: [['Find the way in', 'Gaps around pipes, vents, doors and the roofline are checked first.'], ['Clear the house', 'Traps go where the activity is, away from kids and pets.'], ['Close it up', 'Entry points get sealed so the next one has nowhere to go.']],
+    cost: 'The price depends on how many entry points need sealing, how far they have spread and how many visits it takes. Ask for sealing and trapping to be priced separately so you can compare.',
+    safe: 'Tell us about pets and small children when you call. Traps can go inside locked boxes or in places they can’t reach.',
     faqs: [['How do I know if it is mice or rats?', 'Droppings are the easiest clue. Mouse droppings are about the size of a grain of rice, and rat droppings are noticeably larger. Tell us what you found when you call.'], ['Why do I only hear them at night?', 'Mice and rats are mostly active after dark. Noise during the day can mean there are more of them competing for food.'], ['What should I do before someone comes out?', 'Put food in sealed containers, note where you heard or saw them, and leave droppings where they are so the activity can be traced.']],
   },
   {
@@ -14,6 +18,9 @@ export const services = [
     intro: 'Bed bugs travel in luggage, used furniture and bags, then settle close to where people sleep. They hide in seams and cracks, which is why the whole room needs attention and not only the mattress.',
     signs: ['Itchy bites in a line or cluster', 'Rust-colored or dark specks on sheets', 'Pale shed skins along mattress seams', 'Small flat brown bugs in the bed frame', 'A musty, sweet smell in the room'],
     visit: [['Inspect the room', 'Mattress, frame, headboard, outlets and nearby furniture are checked.'], ['Treat every hiding spot', 'The method depends on the room and how far they have spread.'], ['Check again', 'Eggs can hatch later, so a follow-up look is a normal part of the job.']],
+    cost: 'Price follows the number of rooms, the method used and the follow-up visits. Ask whether the return check is included before you agree.',
+    safe: 'Say so if anyone in the home has asthma, is pregnant or has pets. Heat is one option that uses no spray, and it may suit some homes.',
+    more: ['Bed bug treatment options', [['Heat', 'The room is heated until bugs and eggs die. It can work in a day, and heat-sensitive items need to come out first.'], ['Targeted spray and dust', 'Product goes into seams, cracks and outlets. Expect more than one visit, because eggs hatch later.'], ['Steam and vacuum', 'Good for mattresses and sofas, and normally used together with another method.'], ['Getting ready', 'Wash bedding on hot, dry it on high and bag it. Leave furniture where it is until you’re told to move it.']]],
     faqs: [['Do I have to throw out my mattress?', 'Often not. Hold off until the room has been inspected, because moving a mattress through the house can spread them.'], ['Does having bed bugs mean my home is dirty?', 'No. They follow people and belongings, and turn up in spotless homes too.'], ['Should I sleep in another room?', 'It is usually better to stay put. Bed bugs can follow you and start in a second room.']],
   },
   {
@@ -22,6 +29,8 @@ export const services = [
     intro: 'Cockroaches want water, warmth and crumbs, so bathrooms and kitchens suit them well. They spend most of the day hidden in tight gaps. Seeing one in daylight often means those gaps are filling up.',
     signs: ['Roaches scattering when a light comes on', 'Droppings that look like pepper or coffee grounds', 'Brown egg cases behind appliances', 'A stale, oily smell in cabinets', 'Smear marks near pipes and drains'],
     visit: [['Track them down', 'Under sinks, behind appliances and around plumbing.'], ['Treat the nest areas', 'Bait and targeted treatment go where they hide.'], ['Cut off the supply', 'You get a short list of leaks, gaps and food sources to fix.']],
+    cost: 'A light problem in one kitchen costs less than roaches spread through several rooms or units. Repeat visits are common, so ask what is included.',
+    safe: 'Gel bait goes into cracks instead of onto open surfaces. Mention pets, fish tanks and babies so the treatment can be planned around them.',
     faqs: [['I only saw one. Is that a problem?', 'It can be. Roaches hide in groups, so one in the open is worth a call.'], ['Will store-bought spray fix it?', 'Spray kills the ones you can see and can push the rest deeper into the walls. Skip it before a visit if you can.'], ['Do I need to empty my cabinets?', 'It depends on the treatment. You will be told what to clear before the visit.']],
   },
   {
@@ -30,6 +39,8 @@ export const services = [
     intro: 'The ants on your counter are only the ones out looking for food. The colony is somewhere else, often outside or inside a wall. Wiping the trail away clears the counter for a day. Getting to the colony is what ends it.',
     signs: ['A steady trail along counters or baseboards', 'Ants around pet bowls, sinks or bins', 'Small piles of dirt by cracks or paving', 'Fine sawdust near window or door frames', 'Winged ants indoors'],
     visit: [['Follow the trail', 'The line is traced back to where they get in and where they nest.'], ['Treat the colony', 'Bait goes back to the nest with the workers.'], ['Block the route', 'Cracks and gaps on the trail get closed.']],
+    cost: 'The type of ant and the place it nests set the price. A trail from the yard is usually a smaller job than a nest inside a wall.',
+    safe: 'Ask for bait placed in cracks or closed stations if you have pets. Pick up food bowls before the visit.',
     faqs: [['Why do they keep coming back after I clean?', 'Ants leave a scent trail for each other. Cleaning removes some of it, but the colony keeps sending more until it is treated.'], ['Are winged ants the same as termites?', 'No. Ants have a pinched waist and bent antennae. Termites have a straight body and straight antennae. If you are not sure, describe it on the call.'], ['Should I spray them first?', 'Try not to. Spraying the trail can make the colony split up or move, and it hides the route.']],
   },
   {
@@ -38,22 +49,29 @@ export const services = [
     intro: 'Spiders go where there are other insects to eat. If webs keep coming back in the same corners, something is feeding them. Treating both the spiders and their food supply is what keeps the corners clear.',
     signs: ['New webs in corners within days', 'Egg sacs, like small balls of silk', 'Spiders in basements, garages or closets', 'More small flying insects near lights', 'Webs around outdoor lights and eaves'],
     visit: [['Work out what it is', 'Most house spiders are harmless. The visit sorts out which ones you have.'], ['Clear webs and egg sacs', 'Corners, eaves, garages and storage areas.'], ['Remove the food source', 'The insects drawing them in get treated too.']],
+    cost: 'Cost depends on the size of the home and whether the garage, eaves and basement are included. It can often be combined with treatment for other insects.',
+    safe: 'Web removal uses no product at all. If a spray is suggested, ask how long pets and children should stay out.',
     faqs: [['How can I tell if a spider is dangerous?', 'It is hard to be sure from a glance. Do not handle it. Take a photo from a safe distance and describe it when you call.'], ['What if I have been bitten?', 'Contact a doctor or poison control first, especially with strong pain, spreading redness or trouble breathing.'], ['Why are there more in the fall?', 'Many spiders mature then, and males wander indoors looking for a mate.']],
   },
   {
-    slug: 'termite-control', name: 'Termite control', pest: 'Termites', art: 'termite', where: 'Crawl space', color: '#e6bd86',
+    slug: 'termite-treatment', name: 'Termite treatment', pest: 'Termites', art: 'termite', where: 'Crawl space', color: '#e6bd86',
     line: 'Mud tubes on the foundation, wood that sounds hollow.',
-    intro: 'Termites eat wood from the inside, so a beam can look fine and still be hollow. They stay out of sight for a long time. An early inspection is the cheapest point to catch them.',
+    intro: 'Good termite control starts with finding out how far they have gone. Termites eat wood from the inside, so a beam can look fine and still be hollow. They stay out of sight for a long time. An early inspection is the cheapest point to catch them.',
     signs: ['Pencil-wide mud tubes on the foundation', 'Wood that sounds hollow when tapped', 'Piles of wings on windowsills', 'Paint that bubbles or looks water damaged', 'Doors or windows that start to stick'],
     visit: [['Inspect the structure', 'Foundation, crawl space, attic and any wood touching soil.'], ['Choose the treatment', 'Soil treatment, bait stations or wood treatment, depending on the type.'], ['Keep watch', 'Follow-up checks show whether the colony is gone.']],
+    cost: 'The size of the home, the type of termite and the method all change the price. Ask for the treatment and any yearly follow-up to be quoted separately.',
+    safe: 'Ask what is being used, where it goes and when people and pets can return. Tell the pro about wells, ponds and vegetable beds.',
+    more: ['Termite treatment options', [['Soil treatment', 'A liquid goes into the soil around the foundation so termites meet it on their way in. It is a common choice for termites that nest underground.'], ['Bait stations', 'Stations are set in the ground around the house. Termites carry the bait back to the colony, which takes longer but means less digging.'], ['Wood treatment', 'Affected wood is treated directly. It suits small, reachable areas.'], ['Whole-house treatment', 'When termites live in dry wood across the structure, the whole building may need treating, and you may have to stay elsewhere for a short time.']]],
     faqs: [['How fast do termites do damage?', 'It depends on the type and the size of the colony. Damage builds quietly over months and years, so it pays to look early.'], ['I found wings but no bugs. Is that termites?', 'It could be. Termites drop their wings after they swarm. Keep a few in a bag for the inspection.'], ['Can I break the mud tubes myself?', 'Leave them if you can. They show where the termites are travelling.']],
   },
   {
-    slug: 'wasp-removal', name: 'Wasp nest removal', pest: 'Wasps', art: 'wasp', where: 'Eaves', color: '#ffc14a',
+    slug: 'wasp-nest-removal', name: 'Wasp nest removal', pest: 'Wasps', art: 'wasp', where: 'Eaves', color: '#ffc14a',
     line: 'Steady traffic in and out of one spot on the roofline.',
     intro: 'Wasps defend their nest, and they can sting more than once. Nests under eaves, in wall gaps or in the ground get busier through the summer, so a small one is easier to deal with than a late one.',
     signs: ['Wasps flying in and out of one spot', 'A gray papery nest under eaves or decking', 'Buzzing inside a wall or ceiling', 'Wasps around bins and outdoor food', 'A hole in the lawn with wasps coming and going'],
     visit: [['Find every nest', 'There can be more than one, so the whole exterior gets a look.'], ['Treat and remove', 'It is done with protective gear and from a safe distance.'], ['Stop a repeat', 'Gaps and sheltered spots that suit a nest are pointed out.']],
+    cost: 'A nest you can reach from the ground is a simpler job than one high on a roofline or inside a wall. Say where it is when you call to get a closer price.',
+    safe: 'Keep pets and children indoors during the visit, and ask when the area is safe to use again. The old nest can be taken away.',
     faqs: [['Can I knock the nest down myself?', 'It is risky. Disturbed wasps attack as a group. Keep people and pets away and call.'], ['What if someone is allergic?', 'Keep them well away from the area. If someone has been stung and has trouble breathing or swelling of the face, call 911.'], ['Are they wasps or bees?', 'Wasps are smooth with a narrow waist. Honey bees are rounder and fuzzy. Say what you see, because bees are handled differently.']],
   },
   {
@@ -62,19 +80,67 @@ export const services = [
     intro: 'Mosquitoes lay eggs in still water, and a bottle cap can hold enough. Clearing the water and treating the shady places where adults rest gives you the yard back.',
     signs: ['Bites whenever you sit outside', 'Mosquitoes in shade during the day', 'Wrigglers in buckets, gutters or planters', 'Puddles that stay for days after rain', 'More bites at dawn and dusk'],
     visit: [['Walk the yard', 'Every spot that holds water gets found.'], ['Treat where they rest', 'Shrubs, fence lines and shaded areas.'], ['Break the cycle', 'Standing water is emptied or treated so new ones do not hatch.']],
+    cost: 'Yard size, plants and the number of visits decide the price. Ask for both a single visit and a season so you can compare.',
+    safe: 'Clearing standing water needs no product. If the yard is sprayed, ask about bees, fish ponds and how long to keep pets inside.',
     faqs: [['How often does a yard need treating?', 'It depends on the season, rain and what is nearby. You can talk through one visit or repeat visits on the call.'], ['What can I do today?', 'Empty anything holding water: buckets, saucers, toys, gutters and bird baths.'], ['Is it only a summer problem?', 'It depends on where you live. Warmer places can have mosquitoes for much of the year.']],
+  },
+  {
+    slug: 'termite-inspection', name: 'Termite inspection', pest: 'Termites', art: 'lens', still: true, color: '#c9dfa6',
+    line: 'Find out before the floor tells you.',
+    intro: 'Termites can work for a long time before anything shows. An inspection checks the places they use, tells you whether they are active and shows any damage. It is also a common step when a home is being bought or sold.',
+    words: { signs: 'Good reasons to book an inspection', tick: 'Tick any that apply to your home.', one: 'reason to book', many: 'reasons to book', why: 'What an inspection tells you', local: 'Termite inspections' },
+    signs: ['You’re buying or selling the home', 'You found wings on a windowsill', 'A neighbor has had termites', 'It has been years since the last check', 'Wood touches the soil around the house'],
+    visit: [['Outside first', 'Foundation walls, decks, posts and anything wooden near the soil.'], ['Then inside', 'Attic, crawl space, basement, window frames and under sinks.'], ['A clear answer', 'You hear what was found, where it is and what can be done about it.']],
+    cost: 'Price depends on the size of the home and whether you need a written report for a sale. Ask if the inspection fee comes off the price of treatment.',
+    safe: 'An inspection is mostly looking, tapping and probing wood, so there is normally nothing to keep pets away from. Put nervous dogs in a closed room.',
+    faqs: [['How long does a termite inspection take?', 'Many homes take an hour or two. Large homes and tight crawl spaces take longer.'], ['Do I need to be there?', 'It helps. You can point out what you have seen and look at anything that turns up.'], ['How should I get ready?', 'Clear a path to the attic hatch, crawl space and under the sinks, and move stored items away from the walls.']],
+  },
+  {
+    slug: 'bee-removal', name: 'Bee removal', pest: 'Bees', art: 'bee', color: '#ffe07a',
+    line: 'A humming wall, or a cluster hanging from a branch.',
+    intro: 'A cluster of bees on a branch is often a swarm resting for a day or two. Bees going in and out of a wall have usually moved in and started building comb. The two are handled differently, and honey bees can often be moved alive.',
+    signs: ['A football-sized cluster on a branch or fence', 'Bees using one gap in a wall or roof', 'A steady hum behind drywall', 'Honey or dark stains on a wall or ceiling', 'Many bees around a chimney or vent'],
+    visit: [['Identify them', 'Honey bees, bumble bees and carpenter bees each need a different approach.'], ['Move or remove', 'Live removal is worth asking for with honey bees.'], ['Take out the comb', 'Comb left in a wall can leak and draw in ants, so it comes out and the gap gets closed.']],
+    cost: 'A swarm on a low branch is a quick job. A colony inside a wall costs more, because the wall may have to be opened and repaired. Ask who does the repair.',
+    safe: 'Keep children and pets well back and leave the entrance open. Blocking it can push the bees into the house. Ask for live removal if it matters to you.',
+    faqs: [['Can the bees be saved?', 'Honey bees often can. Say on the call that you would like live removal so you are matched with someone who does it.'], ['Will a swarm leave by itself?', 'It may move on within a day or two. If bees start using a hole in the building, call soon.'], ['What if someone gets stung?', 'Move away from the area. If there is trouble breathing, swelling of the face or many stings, call 911.']],
+  },
+  {
+    slug: 'emergency-pest-control', name: 'Emergency pest control', pest: 'Urgent pest problems', art: 'beacon', still: true, color: '#ff9d86',
+    line: 'When it can’t wait until next week.',
+    intro: 'Some problems can’t sit on a list. Wasps by the front door, a rat in the kitchen or bed bugs the night before guests arrive all need someone soon. Tell us it’s urgent as soon as you call, and ask for the earliest visit open near you.',
+    words: { signs: 'Is it urgent?', tick: 'Tick anything that fits what’s happening now.', one: 'reason to call now', many: 'reasons to call now', why: 'What to say when you call', local: 'Urgent calls' },
+    signs: ['A wasp or bee nest near a door or play area', 'A live rat or mouse in a living area', 'Someone at home is allergic to stings', 'Roaches or rodents in a food business', 'Bites every night and nowhere else to sleep'],
+    visit: [['Make it safe', 'The immediate problem is dealt with or closed off first.'], ['Find the source', 'Once things are calm, the nest or entry point is tracked down.'], ['Plan the rest', 'If a second visit is needed, you agree on it before anyone leaves.']],
+    more: ['What to do while you wait', [['Wasps or bees', 'Get everyone inside, close the windows and stay away from the nest. Don’t spray it or block the hole.'], ['Rat or mouse indoors', 'Close the door to that room and put a towel along the gap. Keep pets out and don’t try to grab it.'], ['Bed bugs', 'Stay in the same room. Moving to the sofa can spread them. Bag your bedding and keep the bags closed.'], ['Roaches in a kitchen', 'Cover food, wipe up water and take the trash out. Skip the spray so the hiding places are easier to find.']]],
+    cost: 'Short-notice, evening and weekend visits can cost more than a planned one. Ask for the call-out price and what it covers before you say yes.',
+    safe: 'Tell us about pets, babies and anyone with allergies or asthma at the start of the call, so the pro arrives knowing.',
+    faqs: [['Can someone come the same day?', 'It depends on who is open near you. Call as early as you can, say it is urgent and ask for the first available visit.'], ['Can I get a 24 hour exterminator?', 'Late visits depend on your area. Call and ask what is open tonight, and what the first slot is tomorrow.'], ['When should I call 911 instead?', 'Call 911 first if someone has trouble breathing, swelling of the face or many stings. Pest control comes after.']],
+  },
+  {
+    slug: 'commercial-pest-control', name: 'Commercial pest control', pest: 'Pests at work', art: 'shop', still: true, color: '#9fcfe0',
+    line: 'For restaurants, warehouses and rental buildings.',
+    intro: 'A pest problem at work touches customers, staff and stock. Visits can be planned around your opening hours, and regular checks catch small problems before a customer does.',
+    words: { signs: 'What are you dealing with?', tick: 'Tick anything that fits your building.', one: 'thing to mention', many: 'things to mention', why: 'Why businesses call', local: 'Business pest control', safe: 'Is it safe around food and customers?' },
+    signs: ['Droppings in a kitchen or stock room', 'Damaged packaging or stock', 'Customers or tenants have complained', 'Flies or roaches near drains and bins', 'An inspection is coming up'],
+    visit: [['Walk the site', 'Kitchens, loading doors, bins, drains and storage.'], ['Treat around your hours', 'Work is timed for when you are closed or quiet where possible.'], ['Set a schedule', 'Regular visits and written notes, so you can show what was done.']],
+    more: ['Pest control for your kind of business', [['Restaurants and food', 'Kitchens, drains, dry stores and bins get the attention. Ask for written notes of every visit.'], ['Warehouses', 'Loading doors, pallets and quiet corners are checked, and rodent stations are placed along the walls.'], ['Property managers', 'Units next door and above are checked too, since pests move through shared walls and pipes.'], ['Offices and shops', 'Break rooms, plants and entrances are the usual trouble spots.']]],
+    cost: 'Building size, the type of business and how often you want visits set the price. Ask for a one-time price and a regular plan side by side.',
+    safe: 'Ask what will be used near food, stock and customers, and how long an area needs to stay closed. Request product details for your records.',
+    faqs: [['Can visits happen outside opening hours?', 'Often, yes. Tell us your hours when you call so you are matched with someone who can work around them.'], ['Do I need a contract?', 'Not always. Some problems need one visit, while food businesses often choose regular ones. Compare both.'], ['Do you cover apartment buildings?', 'Yes. Say how many units there are and which ones have reported a problem.']],
   },
 ];
 
 // The "what are you noticing?" picker on the home page.
 export const clues = [
   ['Scratching at night', 'rodent-control'], ['Bites in a row', 'bed-bug-treatment'], ['A trail on the counter', 'ant-control'],
-  ['Mud tubes outside', 'termite-control'], ['Something ran under the fridge', 'cockroach-control'], ['A papery nest', 'wasp-removal'],
-  ['Webs in every corner', 'spider-control'], ['Can’t sit in the yard', 'mosquito-control'], ['Hollow-sounding wood', 'termite-control'], ['Droppings in a drawer', 'rodent-control'],
+  ['Mud tubes outside', 'termite-treatment'], ['Something ran under the fridge', 'cockroach-control'], ['A papery nest', 'wasp-nest-removal'],
+  ['Webs in every corner', 'spider-control'], ['Can’t sit in the yard', 'mosquito-control'], ['Hollow-sounding wood', 'termite-treatment'], ['Droppings in a drawer', 'rodent-control'], ['Humming in the wall', 'bee-removal'], ['It can’t wait', 'emergency-pest-control'],
 ];
 export const generalFaqs = [
   ['What happens when I call?', 'You tell us what you are seeing and where you live. We match you with a local pest control pro who handles that problem and set up the next step with you.'],
   ['I don’t know what pest it is. Can I still call?', 'Yes. Describe what you saw, heard or found and where in the house it was. That is usually enough to get started.'],
+  ['Is an exterminator the same as pest control?', 'People use both words for the same job. Exterminator usually means clearing out what is there now, and pest control also covers keeping it from coming back. Call for either.'],
   ['Which cities do you cover?', 'Every city we cover is listed on this page with its own number. Pick yours to reach the right team directly.'],
   ['What should I do before the visit?', 'Take photos, note where and when you noticed it, and avoid spraying. Spray can scatter pests and make them harder to trace.'],
 ];

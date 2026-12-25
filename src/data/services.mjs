@@ -60,7 +60,7 @@ export const services = [
     signs: ['Pencil-wide mud tubes on the foundation', 'Wood that sounds hollow when tapped', 'Piles of wings on windowsills', 'Paint that bubbles or looks water damaged', 'Doors or windows that start to stick'],
     visit: [['Inspect the structure', 'Foundation, crawl space, attic and any wood touching soil.'], ['Choose the treatment', 'Soil treatment, bait stations or wood treatment, depending on the type.'], ['Keep watch', 'Follow-up checks show whether the colony is gone.']],
     cost: 'The size of the home, the type of termite and the method all change the price. Ask for the treatment and any yearly follow-up to be quoted separately.',
-    safe: 'Ask what is being used, where it goes and when people and pets can return. Tell the pro about wells, ponds and vegetable beds.',
+    safe: 'Ask what is being used, where it goes and when people and pets can return. Tell the company about wells, ponds and vegetable beds.',
     more: ['Termite treatment options', [['Soil treatment', 'A liquid goes into the soil around the foundation so termites meet it on their way in. It is a common choice for termites that nest underground.'], ['Bait stations', 'Stations are set in the ground around the house. Termites carry the bait back to the colony, which takes longer but means less digging.'], ['Wood treatment', 'Affected wood is treated directly. It suits small, reachable areas.'], ['Whole-house treatment', 'When termites live in dry wood across the structure, the whole building may need treating, and you may have to stay elsewhere for a short time.']]],
     faqs: [['How fast do termites do damage?', 'It depends on the type and the size of the colony. Damage builds quietly over months and years, so it pays to look early.'], ['I found wings but no bugs. Is that termites?', 'It could be. Termites drop their wings after they swarm. Keep a few in a bag for the inspection.'], ['Can I break the mud tubes myself?', 'Leave them if you can. They show where the termites are travelling.']],
   },
@@ -103,7 +103,7 @@ export const services = [
     visit: [['Identify them', 'Honey bees, bumble bees and carpenter bees each need a different approach.'], ['Move or remove', 'Live removal is worth asking for with honey bees.'], ['Take out the comb', 'Comb left in a wall can leak and draw in ants, so it comes out and the gap gets closed.']],
     cost: 'A swarm on a low branch is a quick job. A colony inside a wall costs more, because the wall may have to be opened and repaired. Ask who does the repair.',
     safe: 'Keep children and pets well back and leave the entrance open. Blocking it can push the bees into the house. Ask for live removal if it matters to you.',
-    faqs: [['Can the bees be saved?', 'Honey bees often can. Say on the call that you would like live removal so you are matched with someone who does it.'], ['Will a swarm leave by itself?', 'It may move on within a day or two. If bees start using a hole in the building, call soon.'], ['What if someone gets stung?', 'Move away from the area. If there is trouble breathing, swelling of the face or many stings, call 911.']],
+    faqs: [['Can the bees be saved?', 'Honey bees often can. Say on the call that you would like live removal so we can connect you with a company that does it.'], ['Will a swarm leave by itself?', 'It may move on within a day or two. If bees start using a hole in the building, call soon.'], ['What if someone gets stung?', 'Move away from the area. If there is trouble breathing, swelling of the face or many stings, call 911.']],
   },
   {
     slug: 'emergency-pest-control', name: 'Emergency pest control', pest: 'Urgent pest problems', art: 'beacon', still: true, color: '#ff9d86',
@@ -114,7 +114,7 @@ export const services = [
     visit: [['Make it safe', 'The immediate problem is dealt with or closed off first.'], ['Find the source', 'Once things are calm, the nest or entry point is tracked down.'], ['Plan the rest', 'If a second visit is needed, you agree on it before anyone leaves.']],
     more: ['What to do while you wait', [['Wasps or bees', 'Get everyone inside, close the windows and stay away from the nest. Don’t spray it or block the hole.'], ['Rat or mouse indoors', 'Close the door to that room and put a towel along the gap. Keep pets out and don’t try to grab it.'], ['Bed bugs', 'Stay in the same room. Moving to the sofa can spread them. Bag your bedding and keep the bags closed.'], ['Roaches in a kitchen', 'Cover food, wipe up water and take the trash out. Skip the spray so the hiding places are easier to find.']]],
     cost: 'Short-notice, evening and weekend visits can cost more than a planned one. Ask for the call-out price and what it covers before you say yes.',
-    safe: 'Tell us about pets, babies and anyone with allergies or asthma at the start of the call, so the pro arrives knowing.',
+    safe: 'Tell us about pets, babies and anyone with allergies or asthma at the start of the call, so the company arrives knowing.',
     faqs: [['Can someone come the same day?', 'It depends on who is open near you. Call as early as you can, say it is urgent and ask for the first available visit.'], ['Can I get a 24 hour exterminator?', 'Late visits depend on your area. Call and ask what is open tonight, and what the first slot is tomorrow.'], ['When should I call 911 instead?', 'Call 911 first if someone has trouble breathing, swelling of the face or many stings. Pest control comes after.']],
   },
   {
@@ -127,7 +127,7 @@ export const services = [
     more: ['Pest control for your kind of business', [['Restaurants and food', 'Kitchens, drains, dry stores and bins get the attention. Ask for written notes of every visit.'], ['Warehouses', 'Loading doors, pallets and quiet corners are checked, and rodent stations are placed along the walls.'], ['Property managers', 'Units next door and above are checked too, since pests move through shared walls and pipes.'], ['Offices and shops', 'Break rooms, plants and entrances are the usual trouble spots.']]],
     cost: 'Building size, the type of business and how often you want visits set the price. Ask for a one-time price and a regular plan side by side.',
     safe: 'Ask what will be used near food, stock and customers, and how long an area needs to stay closed. Request product details for your records.',
-    faqs: [['Can visits happen outside opening hours?', 'Often, yes. Tell us your hours when you call so you are matched with someone who can work around them.'], ['Do I need a contract?', 'Not always. Some problems need one visit, while food businesses often choose regular ones. Compare both.'], ['Do you cover apartment buildings?', 'Yes. Say how many units there are and which ones have reported a problem.']],
+    faqs: [['Can visits happen outside opening hours?', 'Often, yes. Tell us your hours when you call so we can connect you with a company that works around them.'], ['Do I need a contract?', 'Not always. Some problems need one visit, while food businesses often choose regular ones. Compare both.'], ['Do you cover apartment buildings?', 'Yes. Say how many units there are and which ones have reported a problem.']],
   },
 ];
 
@@ -137,10 +137,12 @@ export const clues = [
   ['Mud tubes outside', 'termite-treatment'], ['Something ran under the fridge', 'cockroach-control'], ['A papery nest', 'wasp-nest-removal'],
   ['Webs in every corner', 'spider-control'], ['Can’t sit in the yard', 'mosquito-control'], ['Hollow-sounding wood', 'termite-treatment'], ['Droppings in a drawer', 'rodent-control'], ['Humming in the wall', 'bee-removal'], ['It can’t wait', 'emergency-pest-control'],
 ];
+export const whoDoes = ['Who does the pest control work?', 'A local licensed pest control company. We take your call, connect you with one that treats your pest, and they inspect, give you the price and do the treatment.'];
 export const generalFaqs = [
-  ['What happens when I call?', 'You tell us what you are seeing and where you live. We match you with a local pest control pro who handles that problem and set up the next step with you.'],
+  ['What happens when I call?', 'You tell us what you are seeing and where you live. We connect you with a local licensed pest control company that handles that problem, and you set up the visit with them.'],
+  whoDoes,
   ['I don’t know what pest it is. Can I still call?', 'Yes. Describe what you saw, heard or found and where in the house it was. That is usually enough to get started.'],
   ['Is an exterminator the same as pest control?', 'People use both words for the same job. Exterminator usually means clearing out what is there now, and pest control also covers keeping it from coming back. Call for either.'],
-  ['Which cities do you cover?', 'Every city we cover is listed on this page with its own number. Pick yours to reach the right team directly.'],
+  ['Which cities do you cover?', 'Every city is listed on this page with its own number. Pick yours to get connected with a licensed company there.'],
   ['What should I do before the visit?', 'Take photos, note where and when you noticed it, and avoid spraying. Spray can scatter pests and make them harder to trace.'],
 ];

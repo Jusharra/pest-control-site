@@ -57,7 +57,7 @@
       const n = ticks.filter((t) => t.checked).length;
       $$('.meter .bug', tally).forEach((b, i) => b.classList.toggle('on', i < n));
       $('h3', tally).textContent = n ? `${n} ${n === 1 ? tally.dataset.one : tally.dataset.many}` : 'Nothing ticked yet';
-      $('p', tally).textContent = n ? 'Read these out when you call, so you get matched with the right pro.' : 'Even one is worth a call. Tick any that fit and read them out when you ring.';
+      $('p', tally).textContent = n ? 'Read these out when you call, so we connect you with the right company.' : 'Even one is worth a call. Tick any that fit and read them out when you ring.';
     };
     ticks.forEach((t) => t.addEventListener('change', count));
     if (tally) count();
